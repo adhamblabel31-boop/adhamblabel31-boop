@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Adham 👋
 
-<!--
-**adhamblabel31-boop/adhamblabel31-boop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Information Technology Student
 
-Here are some ideas to get you started:
+💻 Currently learning:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python
+* Linux
+* Networking
+* Cybersecurity
+* Git & GitHub
+
+🎯 Goals:
+
+* Improve programming skills
+* Build real projects
+* Learn cybersecurity and system administration
+
+📚 Currently studying:
+
+* CCNA
+* Linux
+* Python
